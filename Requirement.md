@@ -5,3 +5,5 @@
 3. Each champion contain useful information (items, winrate, runes).
 4. User can subscribe for more information.
 5. Donation function work correctly.
+
+[[Home]]
