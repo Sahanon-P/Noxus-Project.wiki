@@ -6,3 +6,12 @@ Note: We as players mostly multi-task between gathering data and playing the gam
 This project will increase our experience to do other projects in the future. Beside this project can gain some profit from advertising, Being an official web base model, If our project deployed successfully. It will solve the problem for newbies that do not know about the league of legend that causes good game experience. We also have a donation feature for users to support us for next web development in the future.
 
  -   When we try to find information about this game while playing it, the websites we found aren't easy to understand at first glance. It took time studying what the numbers on their pages meant, and that’s what we think could be the actual reason why many players do not know what to do in the game and eventually cause their team to collapse most of the time, so we decided to make a greater application that would represent the data they needed as simple as possible but still contains most of the valuable information for their gameplay. 
+
+# Vision
+- For the League of Legends player that want quick information before game start (runes setting, spells, etc.) and player that want information mid-game,
+ our website will be fast and stable so player can receive much faster information during the game.
+
+# Additional Detail
+- We may add additional features such as Dark theme, Social media share button, Developer feedback and more.
+
+
