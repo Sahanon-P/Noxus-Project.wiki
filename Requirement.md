@@ -1,4 +1,4 @@
-## --Requirement for this app--
+# --Requirement for this app--
 
 1. User can enter the website.
 2. User can search the champion that user want to find.
