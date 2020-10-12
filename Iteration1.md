@@ -17,7 +17,7 @@
 6. Merge.
 
 # User Stories
-- add later
+- TBA
 
 # Goal
 1. Create Homepage and Contact us.
