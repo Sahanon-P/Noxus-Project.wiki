@@ -24,11 +24,11 @@
 2. Manage Wiki and Readme.
 
 # Features
-- Home page.
-- Contact Us page.
+1. Home page.
+2. Contact Us page.
 
 # Acceptance Criteria
-- Home page working and stable.
-- Wiki look good and easy to read.
+1. Home page working and stable.
+2. Wiki look good and easy to read.
 
 [[Home]]
