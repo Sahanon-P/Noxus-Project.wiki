@@ -4,9 +4,6 @@
 # Sprint
 - TBA
 
-# User Stories
-- TBA
-
 # Goal
 - TBA
 
