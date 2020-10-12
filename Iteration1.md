@@ -20,12 +20,15 @@
 - add later
 
 # Goal
-- TBA
+1. Create Homepage and Contact us.
+2. Manage Wiki and Readme.
 
 # Features
-- TBA
+- Home page.
+- Contact Us page.
 
 # Acceptance Criteria
-- TBA
+- Home page working and stable.
+- Wiki look good and easy to read.
 
 [[Home]]
