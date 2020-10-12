@@ -16,9 +16,6 @@
 5. Review.
 6. Merge.
 
-# User Stories
-- TBA
-
 # Goal
 1. Create Homepage and Contact us.
 2. Manage Wiki and Readme.
