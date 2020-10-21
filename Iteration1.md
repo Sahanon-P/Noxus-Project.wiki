@@ -8,14 +8,6 @@
 5. CSS stylesheet[Co-op]
 6. Server[Deploy]
 
-# Sprint
-1. User stories - list of features.
-2. Sprint backlog - choose from 1.
-3. Choose items.
-4. Dev.
-5. Review.
-6. Merge.
-
 # Goal
 1. Create Homepage and Contact us.
 2. Manage Wiki and Readme.
