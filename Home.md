@@ -2,6 +2,14 @@
 
 _Information about our project below!_
 
+# Sprint Plan
+1. User stories - list of features.
+2. Sprint backlog - choose from 1.
+3. Choose items.
+4. Develope.
+5. Reviews & Tests.
+6. Merge!
+
 [[Requirement]]
 
 [[Vision Statement]]
@@ -10,3 +18,4 @@ _Information about our project below!_
 
 [[Iteration2]]
 
+[[Iteration3]]
