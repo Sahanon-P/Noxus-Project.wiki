@@ -1,16 +1,20 @@
 # Priority
-- TBA
-
-# Sprint
-- TBA
+1. Find data sources
+2. Mine data
+3. Search bar function
+4. Github page availability
+5. Improves Home page
 
 # Goal
-- TBA
+1. Readable champions data.
+2. Search bar.
+3. Improved Home page.
 
 # Features
-- TBA
+1. json data.
+2. Search function
 
 # Acceptance Criteria
-- TBA
+1. Available data for next iteration.
 
 [[Home]]
