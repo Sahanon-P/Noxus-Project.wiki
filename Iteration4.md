@@ -9,7 +9,7 @@
 
 # Features
 1. Index.html.
-2. Contact.html.
+2. Contact_us.html.
 
 # Acceptance Criteria
 1. Working contact us and home page.
