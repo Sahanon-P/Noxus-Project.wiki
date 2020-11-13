@@ -25,3 +25,7 @@ _Information about our project below!_
 [[Iteration5]]
 
 [[Iteration6]]
+
+[[Checklist]]
+
+[[Procedure]]
